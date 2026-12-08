@@ -201,3 +201,11 @@ Invalid input returns `400` with an `error` message.
 - Summarize selected text from the right-click menu
 - Cache summaries for repeat visits
 - Deploy the backend so no local setup is needed
+
+## Agent skill version
+
+The chunk-and-merge approach used here is also available as a free agent skill
+(SKILL.md) for Claude Code and other coding agents:
+[Long Document Summarizer on Agensi](https://www.agensi.io/skills/long-document-summarizer)
+
+Unlike the extension, the skill can also summarize PDFs and local files.
